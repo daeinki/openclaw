@@ -1,0 +1,18 @@
+#pragma once
+// openclaw-cpp/src/acp/client.hpp
+// Mirrors src/acp/client.ts
+// Description: ACP client
+//
+// This is a stub header. The public API is declared here; the implementation
+// is in the corresponding .cpp file.  Expand as you port the TypeScript logic.
+
+#include <functional>
+#include <optional>
+#include <string>
+#include <vector>
+
+namespace openclaw::acp {
+
+// TODO: declare public types, functions, and classes from src/acp/client.ts
+
+} // namespace openclaw::acp
